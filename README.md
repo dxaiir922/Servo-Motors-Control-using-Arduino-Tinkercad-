@@ -4,6 +4,7 @@ This project controls four servo motors using an Arduino Uno in Tinkercad
 The motors perform two sequential movements:
 
 1-Sweep motion for 2 seconds
+
 2-Stop and hold at 90 degrees
 
 ## Components
