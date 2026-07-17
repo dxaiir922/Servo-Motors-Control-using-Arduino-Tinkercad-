@@ -32,3 +32,4 @@ Power Connections
 ## Code Logic
 - All servo motors perform a sweep motion for 2 seconds
 - After 2 seconds,all motors stop at 90°
+- 
