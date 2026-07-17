@@ -1,4 +1,4 @@
-# Servo-Motors-Control-using-Arduino-Tinkercad-
+# Servo Motors Control using Arduino -Tinkercad-
 
 ## Project Description
 This project controls four servo motors using an Arduino Uno in Tinkercad
